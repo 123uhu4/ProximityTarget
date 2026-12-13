@@ -1,8 +1,9 @@
 {
-  "Author": "YourName",
+  "Author": "Lia",
   "Name": "Proximity Target",
-  "Punchline": "Auto-target players who come within range.",
-  "Description": "Targets players when they enter a configurable radius. Use /ptarget for commands.",
+  "Punchline": "Auto-target a specific player when they come within range.",
+  "Description": "Targets a named player when they enter a configurable radius. Use /ptarget or the plugin's settings window.",
   "InternalName": "ProximityTarget",
+  "RepoUrl": "https://github.com/123uhu4/ProximityTarget",
   "Tags": ["target", "utility"]
 }
