@@ -1,0 +1,8 @@
+{
+  "Author": "YourName",
+  "Name": "Proximity Target",
+  "Punchline": "Auto-target players who come within range.",
+  "Description": "Targets players when they enter a configurable radius. Use /ptarget for commands.",
+  "InternalName": "ProximityTarget",
+  "Tags": ["target", "utility"]
+}
