@@ -9,11 +9,14 @@
     "RepoUrl": "https://github.com/123uhu4/ProximityTarget",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "Tags": ["target", "utility"],
+    "Tags": [
+      "target",
+      "utility"
+    ],
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": "0",
+    "LastUpdate": "1797145961",
     "DownloadLinkInstall": "https://github.com/123uhu4/ProximityTarget/releases/download/v1.0.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/123uhu4/ProximityTarget/releases/download/v1.0.0.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/123uhu4/ProximityTarget/releases/download/v1.0.0.0/latest.zip"
